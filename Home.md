@@ -12,7 +12,7 @@ host : `https://api.gosrock.link`
     data : Array | Object | null |[{[express-validationError](https://github.com/Gosrock/Ticket-Backend/wiki#validation-error)}]  //(성공시 받는 데이타) ,
 }
 ```
-
+[express-validationError](https://github.com/Gosrock/Ticket-Backend/wiki#validation-error)}
 ---
 # 공통 오류
 ---
