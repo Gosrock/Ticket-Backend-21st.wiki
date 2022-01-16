@@ -22,3 +22,16 @@
 
 ## createdAt 
 관리자 페이지 인경우 moment 사용해서 로컬 시간대(UTC +9) 로 변경 하셔야합니다.
+
+```json
+        {
+            "status": "pending-deposit",
+            "phoneNumber": "01094768640",
+            "ticketNumber": 6,
+            "adminTicket": false,
+            "accountName": "이찬진",
+            "_id": "61e04612a23178aaf5c2631d",
+            "createdAt": "2022-01-13T15:32:34.100Z",
+        }
+```
+
