@@ -9,14 +9,14 @@ host : `https://api.gosrock.link`
     status : Number //(필수),
     success : Bool // (성공 여부 필수),
     message: String | null //( 실패시 오류 메시지), 
-    data : Array | Object |[<a url= >{express-validationError}<a/>]  | null  //(성공시 받는 데이타) ,
+    data : Array | Object |[{express-validationError}]  | null  //(성공시 받는 데이타) ,
 }
 ```
 
 ---
 # 공통 오류
 ---
-## validation Error
+## express-validationError
 express-validator에서 잘못된 요청을 거르는 오류 입니다.
 검증에서 오류가난 경우 message 는 "검증오류" 입니다.
 
