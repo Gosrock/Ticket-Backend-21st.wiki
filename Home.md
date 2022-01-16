@@ -98,3 +98,48 @@ host : `https://api.gosrock.link`
 ```
 
 
+
+
+# Api 목록, 요청시 필요한 인증 , 기능 , 작업자
+
+| 연번        | 인증필요여부 |  method   | url     | 기능 | 작업자 |
+| ----------- | ------ | --------------- | -------- |-------- |-------- |
+| NO.01 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.02 | messageToken (3분)  | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.03 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.04 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.05 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.06 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.07 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.08 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.09 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.010 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+
+
+# 헤더 인증 방식 
+
+```sh
+curl https://example.com/authexample
+   -H "Accept: application/json"
+   -H "Authorization: Bearer {token}"
+```
+
+```javascript
+const config = {
+    headers: { Authorization: `Bearer ${token}` }
+};
+
+const bodyParameters = {
+   key: "value"
+};
+
+Axios.post( 
+  'http://localhost:8000/api/v1/get_token_payloads',
+  bodyParameters,
+  config
+).then(console.log).catch(console.log);
+```
+
+
+
+
