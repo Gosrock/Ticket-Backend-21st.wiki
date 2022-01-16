@@ -61,13 +61,6 @@ host : `https://api.gosrock.link`
     ]
 }
 ```
-### express-validatorError
- 
-| name        | type   | description     | Required |
-| ----------- | ------ | --------------- | -------- |
-| msg | String |  오류 내용   | Required    |
-| param | String | 문제가 되는 파라미터   | Required    |
-| location | String | body query 등 받는 부분   | Required    |
 
 
 ---
