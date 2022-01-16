@@ -12,6 +12,8 @@ host : `https://api.gosrock.link`
     data : Array | Object | null |[{express-validatorError}]  //(성공시 받는 데이타) ,
 }
 ```
+
+
 ---
 # 공통 오류
 ---
