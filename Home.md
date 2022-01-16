@@ -44,5 +44,6 @@ express-validator에서 잘못된 요청을 거르는 오류 입니다.
  
 | name        | type   | description     | Required |
 | ----------- | ------ | --------------- | -------- |
-| msg | String | 검색할 문자열   | Required    |
-| msg | String | 검색할 문자열   | Required    |
+| msg | String |  오류 내용   | Required    |
+| param | String | 문제가 되는 파라미터   | Required    |
+| location | String | body query 등 받는 부분   | Required    |
