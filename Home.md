@@ -9,10 +9,9 @@ host : `https://api.gosrock.link`
     status : Number //(필수),
     success : Bool // (성공 여부 필수),
     message: String | null //( 실패시 오류 메시지), 
-    data : Array | Object | null |[{express-validatorError}]  //(성공시 받는 데이타) ,
+    data : Array | Object | null |[{[express-validationError](https://github.com/Gosrock/Ticket-Backend/wiki#validation-error)}]  //(성공시 받는 데이타) ,
 }
 ```
-
 
 ---
 # 공통 오류
