@@ -16,7 +16,7 @@ host : `https://api.gosrock.link`
 ---
 # 공통 오류
 ---
-## express-validationError
+## 검증오류
 express-validator에서 잘못된 요청을 거르는 오류 입니다.
 검증에서 오류가난 경우 message 는 "검증오류" 입니다.
 
@@ -40,10 +40,13 @@ express-validator에서 잘못된 요청을 거르는 오류 입니다.
     ]
 }
 ```
-
+### express-validatorError
  
 | name        | type   | description     | Required |
 | ----------- | ------ | --------------- | -------- |
 | msg | String |  오류 내용   | Required    |
 | param | String | 문제가 되는 파라미터   | Required    |
 | location | String | body query 등 받는 부분   | Required    |
+
+
+---
