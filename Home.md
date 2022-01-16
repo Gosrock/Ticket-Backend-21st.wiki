@@ -113,7 +113,7 @@ host : `https://api.gosrock.link`
 | NO.09 | adminAccessToken | PATCH  | /admin/tickets/:id   |  티켓의 정보를 수정  | 준서 |
 | NO.010 | adminAccessToken | POST  | /admin/tickets/info   |  티켓 관련한 통계  | 준서 |
 | NO.11 | adminAccessToken | POST  | /admin/tickets  |  공짜 티켓 발급   |민준 |
-| NO.12 | adminAccessToken | POST  | /admin/register  |  어드민 회원가입  | 찬진 |
+|[NO.12](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%EC%96%B4%EB%93%9C%EB%AF%BC%5D-%5B%EC%9D%B8%EC%A6%9D%5D-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%ED%95%98%EA%B8%B0) | adminAccessToken | POST  | /admin/register  |  어드민 회원가입  | 찬진 |
 
 
 ---
