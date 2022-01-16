@@ -95,18 +95,16 @@ host : `https://api.gosrock.link`
     "success": false,
     "message": "서버내부오류"
 }
-```
+``
 
-
-
-
+---
 # Api 목록, 요청시 필요한 인증 , 기능 , 작업자
 
 | 연번        | 인증필요여부 |  method   | url     | 기능 | 작업자 |
 | ----------- | ------ | --------------- | -------- |-------- |-------- |
-| NO.01 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.02 | messageToken (3분)  | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.03 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.01 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 경민 |
+| NO.02 | messageToken (3분)  | POST  | auth/validation   |  문자메시지 인증   | 경민 |
+| NO.03 | 불필요 | POST  | admin/register   |  관리자용 회원가입   | 노경민 |
 | NO.04 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
 | NO.05 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
 | NO.06 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
@@ -115,7 +113,7 @@ host : `https://api.gosrock.link`
 | NO.09 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
 | NO.010 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
 
-
+---
 # 헤더 인증 방식 
 Bearer 헤더로 사용
 
