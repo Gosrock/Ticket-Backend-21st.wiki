@@ -108,7 +108,7 @@ host : `https://api.gosrock.link`
 | [NO.04](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%ED%8B%B0%EC%BC%93%5D-%ED%8B%B0%EC%BC%93-%EB%B0%9C%EA%B8%89%ED%95%98%EA%B8%B0) | userAccessToken | POST  | /tickets   |  티켓 발급하기  | 찬진 |
 | NO.05 | 불필요 | GET  | /tickets/:id   |  티켓 한개의 정보 받아오기  | 승희 |
 | NO.06 | 불필요 | GET  | /tickets/count   | 홈페이지 티켓 발급 갯수 요청   | 승희 |
-| NO.07 | userAccessToken | GET  | /tickets   |  내가 발급한 티켓 찾기   | 찬진 |
+| [NO.07](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%ED%8B%B0%EC%BC%93%5D-%EB%B0%9C%EA%B8%89%ED%95%9C-%EB%82%B4-%ED%8B%B0%EC%BC%93-%ED%99%95%EC%9D%B8-%ED%95%98%EA%B8%B0) | userAccessToken | GET  | /tickets   |  내가 발급한 티켓 찾기   | 찬진 |
 | NO.08 | adminAccessToken | POST  |/admin/tickets?page&searchString&searchOption   | 어드민에서 티켓 리스트 검색  | 민준 |
 | NO.09 | adminAccessToken | PATCH  | /admin/tickets/:id   |  티켓의 정보를 수정  | 준서 |
 | NO.010 | adminAccessToken | POST  | /admin/tickets/info   |  티켓 관련한 통계  | 준서 |
