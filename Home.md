@@ -95,23 +95,26 @@ host : `https://api.gosrock.link`
     "success": false,
     "message": "서버내부오류"
 }
-``
+```
 
 ---
 # Api 목록, 요청시 필요한 인증 , 기능 , 작업자
 
 | 연번        | 인증필요여부 |  method   | url     | 기능 | 작업자 |
 | ----------- | ------ | --------------- | -------- |-------- |-------- |
-| NO.01 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 경민 |
-| NO.02 | messageToken (3분)  | POST  | auth/validation   |  문자메시지 인증   | 경민 |
-| NO.03 | 불필요 | POST  | admin/register   |  관리자용 회원가입   | 노경민 |
-| NO.04 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.05 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.06 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.07 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.08 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.09 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
-| NO.010 | 불필요 | POST  | auth/message   |  문자메시지 요청   | 노경민 |
+| NO.01 | 불필요 | POST  | /auth/message   |  문자메시지 요청   | 경민 |
+| NO.02 | messageToken (3분)  | POST  | /auth/validation   |  문자메시지 인증   | 경민 |
+| NO.03 | 불필요 | POST  | /admin/login  |  관리자용 로그인   | 찬진 |
+| NO.04 | userAccessToken | POST  | /tickets   |  문자메시지 요청   | 찬진 |
+| NO.05 | 불필요 | GET  | /tickets/:id   |  티켓 한개의 정보 받아오기  | 승희 |
+| NO.06 | 불필요 | GET  | /tickets/count   | 홈페이지 티켓 발급 갯수 요청   | 승희 |
+| NO.07 | userAccessToken | GET  | /tickets   |  내가 발급한 티켓 찾기   | 찬진 |
+| NO.08 | adminAccessToken | POST  |/admin/tickets?page&searchString&searchOption   | 어드민에서 티켓 리스트 검색  | 민준 |
+| NO.09 | adminAccessToken | PATCH  | /admin/tickets/:id   |  티켓의 정보를 수정  | 준서 |
+| NO.010 | adminAccessToken | POST  | /admin/tickets/info   |  티켓 관련한 통계  | 준서 |
+| NO.11 | adminAccessToken | POST  | /admin/tickets  |  공짜 티켓 발급   |민준 |
+| NO.12 | adminAccessToken | POST  | /admin/register  |  어드민 회원가입  | 찬진 |
+
 
 ---
 # 헤더 인증 방식 
