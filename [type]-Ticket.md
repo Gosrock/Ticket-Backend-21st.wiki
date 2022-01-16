@@ -1,0 +1,24 @@
+## Ticket : object
+| Name             | Type   | Description           |
+| ---------------- | ------ | --------------------- |
+| _id | String |   고유 아이디  |
+| status      | String | ['confirm-deposit', 'pending-deposit', 'enter', 'non-deposit' ] 중 하나의 값 |
+| phoneNumber | String or null | 전화번호( 어드민 티켓인 경우 없을 수있음) |
+| ticketNumber | Number |  티켓 연번   |
+| adminTicket | Boolean |  공짜티켓은 true  공짜티켓이 아닌경우 false |
+| _id | String | 유저 아이디  |
+| createdAt | String |UTC +00 기준 티켓 발급 일시  |
+
+
+## 티켓 상태
+
+![image 3](https://user-images.githubusercontent.com/13329304/149650903-ae7503ba-f368-4a6d-a429-1c2f3a20736e.png)
+
+['confirm-deposit', 'pending-deposit', 'enter', 'non-deposit' ]
+ - confirm-deposit 입금 확인 완료된 상태
+ - pending-deposit 입금 확인 중인 상태
+ - enter 입장 완료된 상태
+ - non-deposit 미입금 처리
+
+## createdAt 
+관리자 페이지 인경우 moment 사용해서 로컬 시간대(UTC +9) 로 변경 하셔야합니다.
