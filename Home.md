@@ -104,7 +104,7 @@ host : `https://api.gosrock.link`
 | ----------- | ------ | --------------- | -------- |-------- |-------- |
 | NO.01 | 불필요 | POST  | /auth/message   |  문자메시지 요청   | 경민 |
 | NO.02 | messageToken (3분)  | POST  | /auth/validation   |  문자메시지 인증   | 경민 |
-| [NO.03](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%ED%8B%B0%EC%BC%93%5D-%ED%8B%B0%EC%BC%93-%EB%B0%9C%EA%B8%89%ED%95%98%EA%B8%B0) | 불필요 | POST  | /admin/login  |  관리자용 로그인   | 찬진 |
+| [NO.03](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%EC%96%B4%EB%93%9C%EB%AF%BC%5D-%5B%EC%9D%B8%EC%A6%9D%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%95%98%EA%B8%B0) | 불필요 | POST  | /admin/login  |  관리자용 로그인   | 찬진 |
 | NO.04 | userAccessToken | POST  | /tickets   |  문자메시지 요청   | 찬진 |
 | NO.05 | 불필요 | GET  | /tickets/:id   |  티켓 한개의 정보 받아오기  | 승희 |
 | NO.06 | 불필요 | GET  | /tickets/count   | 홈페이지 티켓 발급 갯수 요청   | 승희 |
