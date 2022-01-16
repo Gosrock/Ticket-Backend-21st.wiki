@@ -117,13 +117,16 @@ host : `https://api.gosrock.link`
 
 
 # 헤더 인증 방식 
+Bearer 헤더로 사용
 
+## curl 예시
 ```sh
 curl https://example.com/authexample
    -H "Accept: application/json"
    -H "Authorization: Bearer {token}"
 ```
 
+## axios 예시
 ```javascript
 const config = {
     headers: { Authorization: `Bearer ${token}` }
@@ -139,6 +142,12 @@ Axios.post(
   config
 ).then(console.log).catch(console.log);
 ```
+
+## postman 예시
+![무제](https://user-images.githubusercontent.com/13329304/149652738-a25a45f4-bdff-4da3-8174-7c7d41855cb3.jpg)
+
+ - 콜렉션 또는 폴더에 Bearer Token 으로 설정. 인증이 필요한 부분에 요청을 헤더에 담아서 보낼 수 있음
+ `유저 인증 , 어드민 인증 다른 폴더에 설정해서 보낼것 !`
 
 
 
