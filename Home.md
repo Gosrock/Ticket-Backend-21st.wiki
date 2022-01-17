@@ -102,7 +102,7 @@ host : `https://api.gosrock.link`
 
 | 연번        | 인증필요여부 |  method   | url     | 기능 | 작업자 |
 | ----------- | ------ | --------------- | -------- |-------- |-------- |
-| NO.01 | 불필요 | POST  | /auth/message   |  문자메시지 요청   | 경민 |
+| [NO.01](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%EC%9D%B8%EC%A6%9D%EB%AC%B8%EC%9E%90%5D%EC%9D%B8%EC%A6%9D-%EB%AC%B8%EC%9E%90-%EC%A0%84%EC%86%A1-%EC%9A%94%EC%B2%AD) | 불필요 | POST  | /auth/message   |  문자메시지 요청   | 경민 |
 | [NO.02](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%EC%9D%B8%EC%A6%9D%EB%AC%B8%EC%9E%90%5D%EC%9D%B8%EC%A6%9D-%EB%AC%B8%EC%9E%90-%EA%B2%80%EC%A6%9D) | messageToken (3분)  | POST  | /auth/validation   |  문자메시지 인증   | 경민 |
 | [NO.03](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%EC%96%B4%EB%93%9C%EB%AF%BC%5D-%5B%EC%9D%B8%EC%A6%9D%5D-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%95%98%EA%B8%B0) | 불필요 | POST  | /admin/login  |  관리자용 로그인   | 찬진 |
 | [NO.04](https://github.com/Gosrock/Ticket-Backend/wiki/%5B%ED%8B%B0%EC%BC%93%5D-%ED%8B%B0%EC%BC%93-%EB%B0%9C%EA%B8%89%ED%95%98%EA%B8%B0) | userAccessToken | POST  | /tickets   |  티켓 발급하기  | 찬진 |
