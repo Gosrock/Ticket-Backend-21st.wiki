@@ -6,7 +6,7 @@
 | phoneNumber | String or null | 전화번호( 어드민 티켓인 경우 없을 수있음) |
 | ticketNumber | Number |  티켓 연번   |
 | adminTicket | Boolean |  공짜티켓은 true  공짜티켓이 아닌경우 false |
-| _id | String | 유저 아이디  |
+| accountName | String | 입금자명  |
 | createdAt | String |UTC +00 기준 티켓 발급 일시  |
 
 
