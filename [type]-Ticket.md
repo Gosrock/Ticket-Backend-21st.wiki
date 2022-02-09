@@ -11,7 +11,7 @@
 | updatedAt | String |UTC +00 티켓 정보가 업데이트 된 시간  |
 | studentID | String |  (코로나대응) 학번 정보 추가  |
 | smallGroup | Boolean | (코로나대응) 소모임 여부  |
-
+| manager | String or null |  티켓의 정보를 수정한 관련관리자 아이디  |
 
 ## 티켓 상태
 
